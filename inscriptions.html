@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscriptions · Qatar U17 2026</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">Qatar <span>U17</span></a>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Présentation</a>
+          <a href="tournoi.html">Tournoi</a>
+          <a href="programme.html">Programme</a>
+          <a href="pratique.html">Infos pratiques</a>
+          <a href="inscriptions.html" aria-current="page">Inscriptions</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenu" class="wrap">
+      <div class="hero">
+        <div>
+          <p class="kicker">Atelier universitaire · Simulation</p>
+          <h1>S’inscrire <em>à un atelier</em></h1>
+          <p class="lead">Ce qui me passionne dans le football, c’est autant la détection des jeunes joueurs que l’organisation d’un événement sportif. À partir du Mondial U17 au Qatar, j’ai imaginé deux ateliers pour découvrir ces métiers à travers une situation concrète. Lequel aimeriez-vous essayer ?</p>
+        </div>
+
+
+        
+      </div>
+      <section class="atelier">
+  <div>
+<h2>Atelier 1 - Dans la peau d’un recruteur</h2>
+<p><em>30 minutes · Observation et détection</em></p>
+
+<p>Que remarquez-vous chez un joueur quand vous arrêtez de suivre le ballon ? Regardez une première fois une séquence de match, puis choisissez un joueur et observez-le de nouveau. Où se place-t-il pour recevoir une passe ? Regarde-t-il autour de lui avant de contrôler le ballon ? Comment réagit-il quand son équipe le perd ? À la fin de l’atelier, rédigez une courte fiche avec une qualité repérée, l’action qui justifie votre avis et un point à vérifier lors d’un prochain match.</p>
+</div>
+  <img src="images/recruteur.jpg"
+       alt="Un recruteur observe le match depuis les tribunes et prend des notes.">
+</section>
+
+<section class="atelier">
+  <div>
+<h2>Atelier 2 - Dans la peau du team manager d’une sélection</h2>
+<p><em>30 minutes · Anticipation et organisation sportive</em></p>
+
+<p>Votre sélection dispute demain son premier match du Mondial. En tant que team manager, vous devez préparer le déplacement et permettre aux joueurs comme au staff de savoir où être et à quelle heure. Dans ce scénario, le coup d’envoi est fixé à 17 h et le sélectionneur souhaite commencer l’échauffement à 16 h 15. À vous de remonter le fil de la journée pour fixer l’heure d’arrivée au stade, le départ de l’hôtel, le repas et la réunion d’équipe. Vérifiez aussi qui prend en charge les maillots, le matériel et les accréditations. Dernier défi : le chauffeur annonce vingt minutes de retard. Que pouvez-vous ajuster et qui devez-vous prévenir en premier ? À la fin de l’atelier, vous repartez avec votre feuille de route du jour de match et une solution de repli.</p>
+  </div>
+  <img src="images/team-manager.jpg"
+       alt="Un team manager prépare le matériel avant le départ du bus de l’équipe.">
+</section>
+      <section class="section">
+        <h2>Choisir son atelier</h2>
+        <form action="inscriptions.html#confirmation" method="get">
+          <label for="prenom">Nom Prénom</label>
+          <input id="prenom" required maxlength="60" placeholder="Clément Broche" autocomplete="off">
+          <label for="courriel">Adresse e-mail</label>
+          <input id="courriel" type="email" placeholder="clément@example.org" required autocomplete="off">
+          <label for="atelier">Dans quel rôle veux-tu être ?</label>
+          <select required id="atelier">
+            <option value="">Choisir un thème</option>
+            <option>Dans la peau d'un recruteur</option>
+            <option>Dans la peau d'un Team Manager d'une séléction</option>
+          </select>
+          <button type="submit">Valider mon inscription test</button>
+        </form>
+        <p id="confirmation" tabindex="-1"><strong>Félicitation !</strong> Le formulaire a été validé dans ton navigateur. Aucune donnée n’a été transmise.</p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Mathis Brocherieux · M2 STAPS MOS · Université Paris Nanterre</span>
+        <a href="https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026">Tournoi officiel ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>

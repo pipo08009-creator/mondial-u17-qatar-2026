@@ -1,0 +1,35 @@
+NOTE SUR L’UTILISATION DE L’IA
+
+L’événement et l’édition ont été choisis par l’étudiant. ChatGPT (Codex) a été utilisé pour proposer la structure, rédiger une première version du contenu, produire le HTML et le CSS et préparer les illustrations. Le prompt de conception figure dans prompt.txt. La structure HTML, les ressources locales, les liens internes et les attributs du formulaire ont été vérifiés par un script. Sublime Text sert à la reprise manuelle du projet et GitHub Pages à sa publication.
+
+
+Sources principales
+Tournoi : https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026
+Format, calendrier et lieux : https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/match-schedule-revealed
+Seizièmes : https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/programme-officiel-des-16es-de-finale
+Demi-finales : https://www.fifa.com/fr/tournaments/mens/u17worldcup/qatar-2026/articles/presentation-demi-finales-10-decembre-mondial-u17-2026
+Billets et accessibilité : https://rusecure.fifa.com/organisation/media-releases/visa-presale-opens-u17-world-cup-qatar-2026-tickets
+Formation : https://formations.parisnanterre.fr/fr/formations-2026-2027/les-formations/master-05/staps-management-du-sport-master-JWQHDD61/management-des-organisations-sportives-JX333LL4.html
+
+MODIFICATIONS PERSONNELLES
+Fichier et section modifiés : Index, section "Mon projet professionnel"
+Formulation ou élément initial : Je souhaite devenir agent sportif dans le football. Ce tournoi m’intéresse parce qu’il expose très tôt les joueurs au regard des clubs. J’aimerais comprendre comment les accompagner quand une performance de quelques minutes attire soudain l’attention.
+Modification effectivement réalisée : Deux passions m'animent : l'événementiel sportif et la détection de jeunes joueurs. En effet, ce tournoi est intéressant de mon point de vu puisqu'il me permet d'analyser le fonctionnement d'une compétition et dans un même temps, ce tournois expose très tôt les joueurs au regard des clubs.
+
+Fichier et section modifiés : Index, section "Mon expérience de l'événementiel"
+Formulation ou élément initial : Mon stage aux Paris Musketeers m’a fait découvrir la préparation des jours de match. Au Qatar, je regarde aussi ce qui se passe autour du terrain : comment orienter les spectateurs quand plusieurs rencontres se jouent sur le même complexe ?
+Modification effectivement réalisée : Mes missions d'officier de liaison avec la FFF pour les équipes internationales de jeunes, comme la Finlande U17 ou encore la Slovénie U17, m’ont fait découvrir la préparation aux compétitions de jeunes joueurs. J'ai pu aussi être au cœur d'un grand événement, les JO de Paris2024, en tant qu'officier de liaison pour l'équipe de foootball masculine de Guinée. Ainsi, ces exepériences me permettent de mieux comprendre le déroulement d'une compétiton internationale et au Qatar, je regarde aussi ce qui se passe autour du terrain : comment orienter les spectateurs quand plusieurs rencontres se jouent sur le même complexe ?
+
+Fichier et section modifiés : Tournois, section "Présentation"
+Formulation ou élément initial : Au Mondial masculin U17, les jeunes internationaux portent le maillot de leur sélection. Au Qatar, trois rencontres de groupe leur donnent une première occasion de se mesurer à des équipes formées dans d’autres traditions de jeu.
+Modification effectivement réalisée : Du 19 novembre au 13 décembre 2026, le Qatar accueille 48 sélections pour la Coupe du monde masculine U17. Pour ces jeunes footballeurs, l’enjeu est double. Ils jouent pour emmener leur pays le plus loin possible, à un âge où ils cherchent encore à se faire une place en club. C’est cette rencontre entre une ambition collective et des parcours individuels qui m’intéresse dans ce Mondial.
+
+Fichier et section modifiés : Inscription, section "Présentation"
+Formulation ou élément initial : Teste une inscription à un atelier fictif d’analyse du Mondial. Utilise un prénom et une adresse fictifs. La validation se fait dans ton navigateur, sans enregistrement ni réservation de billet.
+Modification effectivement réalisée : Ce qui me passionne dans le football, c’est autant la détection des jeunes joueurs que l’organisation d’un événement sportif. À partir du Mondial U17 au Qatar, j’ai imaginé deux ateliers pour découvrir ces métiers à travers une situation concrète. Lequel aimeriez-vous essayer ?
+Atelier 1 - Dans la peau d’un recruteur
+30 minutes · Observation et détection
+Que remarquez-vous chez un joueur quand vous arrêtez de suivre le ballon ? Regardez une première fois une séquence de match, puis choisissez un joueur et observez-le de nouveau. Où se place-t-il pour recevoir une passe ? Regarde-t-il autour de lui avant de contrôler le ballon ? Comment réagit-il quand son équipe le perd ? À la fin de l’atelier, rédigez une courte fiche avec une qualité repérée, l’action qui justifie votre avis et un point à vérifier lors d’un prochain match.
+Atelier 2 - Dans la peau du team manager d’une sélection
+30 minutes · Anticipation et organisation sportive
+Votre sélection dispute demain son premier match du Mondial. En tant que team manager, vous devez préparer le déplacement et permettre aux joueurs comme au staff de savoir où être et à quelle heure. Dans ce scénario, le coup d’envoi est fixé à 17 h et le sélectionneur souhaite commencer l’échauffement à 16 h 15. À vous de remonter le fil de la journée pour fixer l’heure d’arrivée au stade, le départ de l’hôtel, le repas et la réunion d’équipe. Vérifiez aussi qui prend en charge les maillots, le matériel et les accréditations. Dernier défi : le chauffeur annonce vingt minutes de retard. Que pouvez-vous ajuster et qui devez-vous prévenir en premier ? À la fin de l’atelier, vous repartez avec votre feuille de route du jour de match et une solution de repli.
